@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Arushi ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#240018,#650c39,#180016);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+header {
+  padding: 65px 18px 35px;
+}
+h1 {
+  font-size: 42px;
+  color: #ffb6d5;
+  text-shadow: 0 0 20px #ff4d9d;
+}
+h2 { color: #ffb6d5; }
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+button {
+  background: #ff4d91;
+  color: white;
+  border: 0;
+  border-radius: 30px;
+  padding: 15px 27px;
+  font-size: 17px;
+  cursor: pointer;
+}
+section {
+  padding: 35px 18px;
+  max-width: 750px;
+  margin: auto;
+}
+.card {
+  background: #ffffff15;
+  border: 1px solid #ffffff30;
+  border-radius: 22px;
+  padding: 22px;
+  margin: 20px 0;
+  box-shadow: 0 0 25px #ff4d9130;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.gallery img:first-child {
+  grid-column: span 2;
+  height: 300px;
+}
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+}
+@keyframes float {
+  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+footer {
+  padding: 40px 15px;
+  color: #ffb6d5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div style="font-size:55px">🎂 ❤️ 🎀</div>
+  <h1>Happy Birthday<br>Arushi!</h1>
+  <p>December 7 ✨</p>
+  <button onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">
+    Open Your Surprise 💌
+  </button>
+</header>
+
+<section id="surprise">
+  <div class="card">
+    <h2>Dear Arushi ❤️</h2>
+    <p>
+      Today is not just another day.
+      Today is the birthday of someone truly special.
+      May your life always be filled with happiness,
+      beautiful memories, endless smiles and love.
+    </p>
+    <p>Keep smiling and shining always! 🌹</p>
+  </div>
+</section>
+
+<section>
+  <h2>📸 Beautiful Memories</h2>
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Memory 1">
+    <img src="photo2.jpg" alt="Memory 2">
+    <img src="photo3.jpg" alt="Memory 3">
+  </div>
+  <p>Every picture holds a beautiful memory. ❤️</p>
+</section>
+
+<section>
+  <div class="card">
+    <h2>🎵 A Song For You</h2>
+    <p>Play this special song and enjoy your day!</p>
+    <iframe
+      width="100%"
+      height="200"
+      src="https://www.youtube-nocookie.com/embed/dTc8_4zeFPc"
+      title="Birthday song"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      style="border:0;border-radius:15px">
+    </iframe>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>💖 One Special Wish</h2>
+    <p>
+      May every dream in your heart come true.
+      May every new morning bring you hope,
+      and every night bring you peace.
+    </p>
+    <h2>Happy Birthday, Arushi! 🎂</h2>
+    <div style="font-size:45px">💗 🌸 💗</div>
+  </div>
+</section>
+
+<footer>
+  Made with ❤️ just for Arushi<br>
+  December 7
+</footer>
+
+<script>
+function makeHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = '❤️';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = (15 + Math.random()*25) + 'px';
+  heart.style.animationDuration = (4 + Math.random()*5) + 's';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 9000);
+}
+setInterval(makeHeart, 450);
+</script>
+
+</body>
+</html>
